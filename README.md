@@ -153,20 +153,6 @@ Git · GitHub · Postman · Swagger · Jira · VS Code
 
 ---
 
-## 🎯 Current Focus
-
-- ⛓️ Exploring and building in the Bittensor ecosystem.
-- 🤖 Developing decentralized AI applications and subnet-related solutions.
-- 🧠 Understanding miner, validator, and incentive mechanisms.
-- 🔬 Exploring distributed machine learning and AI model evaluation.
-- 🧩 Developing multi-agent systems with LangGraph.
-- 🔍 Exploring advanced RAG architectures and vector search.
-- ⚡ Building high-performance backend APIs with Python and FastAPI.
-- 🏗️ Designing scalable AI-powered backend architectures.
-- ☁️ Improving AI application deployment and cloud infrastructure.
-
----
-
 ## 📊 GitHub Statistics
 
 <p align="center">
