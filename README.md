@@ -32,61 +32,38 @@ I enjoy designing, developing, and deploying AI-powered applications, intelligen
 
 ---
 
-## ⛓️ Bittensor & Decentralized AI
+## ⛓️ Decentralized AI, Machine Learning & Blockchain
 
-My primary focus is exploring and building within the **Bittensor ecosystem**, where decentralized networks enable open participation in machine intelligence.
-
-I'm interested in the intersection of blockchain technology, distributed computing, machine learning, and incentive-driven AI systems.
+Exploring and building at the intersection of **Decentralized AI, Blockchain, Distributed Computing, and Machine Learning**, with a primary focus on the Bittensor ecosystem and practical AI applications.
 
 **Areas of Focus**
 
-- Bittensor Ecosystem & Architecture
-- Decentralized Artificial Intelligence
-- Bittensor Subnets
+- Bittensor Ecosystem & Subnet Architecture
 - Miner & Validator Development
+- Decentralized AI & Distributed Machine Learning
 - Incentive Mechanisms & Network Economics
-- Distributed Machine Learning
-- AI Model Evaluation & Benchmarking
+- Large Language Models (LLMs)
+- Generative AI & AI Agents
+- Retrieval-Augmented Generation (RAG)
+- LangChain & LangGraph
+- Model Training, Fine-Tuning & Evaluation
+- AI Benchmarking & Optimization
+- Prompt Engineering & LLM Integration
+- Intelligent Automation & Agentic Workflows
 - Open-Source AI Infrastructure
-- Integration of LLMs with Decentralized Networks
 
 **Technologies & Ecosystem**
 
 <p>
   <img src="https://img.shields.io/badge/Bittensor-000000?style=for-the-badge&logo=bitcoin&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Blockchain-121D33?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Web3-5941A9?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Distributed_AI-00D9FF?style=for-the-badge&logoColor=white"/>
-</p>
-
----
-
-## 🧠 AI & Machine Learning
-
-Building practical AI systems that solve real-world problems.
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Blockchain-121D33?style=for-the-badge"/>
 </p>
-
-**Areas of Interest**
-
-- Large Language Models (LLMs)
-- Generative AI Applications
-- Retrieval-Augmented Generation (RAG)
-- AI Agents & Agentic Workflows
-- LangChain & LangGraph
-- Prompt Engineering & LLM Integration
-- Machine Learning & Deep Learning
-- Intelligent Automation
-- Decentralized AI Applications
 
 ---
 
