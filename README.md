@@ -18,16 +18,6 @@ My current focus is on **Bittensor and decentralized machine intelligence**, exp
 
 I enjoy designing, developing, and deploying AI-powered applications, intelligent agents, scalable APIs, and decentralized AI solutions.
 
-- 🔭 **Currently Working On:** Bittensor, Decentralized AI, Generative AI, and LLM applications.
-- 🧠 **Core Expertise:** AI Engineering, LLM Engineering, Backend Development, and Intelligent Automation.
-- ⛓️ **Bittensor Interests:** Subnets, Decentralized Machine Learning, Miners, Validators, and Incentive Mechanisms.
-- 🤖 **AI Interests:** RAG, AI Agents, Agentic Workflows, LangGraph, and LLM Integration.
-- ⚙️ **Backend Interests:** REST APIs, Microservices, System Design, and Scalable Architectures.
-- ☁️ **Infrastructure:** Docker, AWS, Cloud Deployment, and Production AI Workflows.
-- 🤝 **Open To:** Bittensor projects, AI engineering opportunities, backend development, and innovative collaborations.
-- ⚽ **Sports:** Football enthusiast who loves watching matches and following the beautiful game.
-- 🎧 **Beyond Coding:** Music enthusiast.
-
 > "The difference between the impossible and the possible lies in a person's determination." — Tommy Lasorda
 
 ---
